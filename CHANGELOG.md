@@ -2,6 +2,27 @@
 
 All notable changes to the Claude Code and Codex Assist extension will be documented in this file.
 
+## [0.8.5] - 2026-11-26
+
+### Added
+
+- **Refresh One Provider's Quota** - Each card on the dashboard's Plan usage tab now has its own refresh button that fetches only that provider's quota, leaving the others as they are.
+
+### Improved
+
+- **Faster, Lighter Extension** - Startup no longer scans every session file before the extension is ready, switching back to VS Code no longer rescans your history each time, and files the index skips on purpose are not re-checked on every launch. The extension's own code also takes about 45% less memory in each window.
+- **Faster Live Conversations** - A conversation that is still running now updates only the newest part of the chat instead of redrawing the whole thing, and switching back to a conversation tab that hasn't changed no longer redraws it.
+- **Snappier History List** - Clicked sessions show that they are opening straight away, and pinning, hiding, archiving, deleting, or tagging a session updates the list in place without losing your scroll position or open groups.
+- **Dashboard Quota Refresh Respects Rate Limits** - The dashboard's automatic quota refresh now shares the status bar's cache and Claude rate-limit back-off instead of making its own requests.
+
+### Fixed
+
+- **Cursor Plan Usage on macOS** - Cursor 3.27 and later on macOS store their sign-in encrypted, so Cursor plan usage stopped loading and said the session had expired. The dashboard's Cursor card now has an "Allow Keychain access" button that lets the extension read it. macOS asks for your permission once.
+- **Plan Usage Reset Times Cut Off** - Reset times on Plan usage tiles show in full again instead of being clipped to "resets…".
+- **Inflated File Timeline Counts** - Files edited several times during a live session no longer pile up extra entries in the File Timeline.
+- **Grok Sessions Re-indexed on Every Launch** - About half of Grok sessions are no longer re-indexed each time VS Code starts.
+- **"No History" Notice** - The notice that no history was found now shows only once, and no longer appears for OpenCode or ZCode users.
+
 ## [0.8.4] - 2026-11-23
 
 ### Added

@@ -225,6 +225,8 @@
   "Claude Code Usage: Failed to load usage data": "Utilisation de Claude Code : échec du chargement des données d'utilisation",
   "API Usage Quota - Loading...": "Quota d'utilisation de l'API - Chargement...",
   "$(sync~spin) Quota...": "$(sync~spin) Quota...",
+  "$(pulse) Plan usage": "$(pulse) Utilisation du plan",
+  "Plan usage shows here once CCAssist setup is finished.": "L'utilisation du plan s'affichera ici une fois la configuration de CCAssist terminée.",
   "Failed to parse Claude API response": "Échec de l'analyse de la réponse de l'API Claude",
   "Claude token expired. Run `claude login` to refresh.": "Le jeton Claude a expiré. Exécutez `claude login` pour actualiser.",
   "Third-party access restricted by Anthropic (HTTP 403). Local stats are unaffected.": "Accès tiers restreint par Anthropic (HTTP 403). Les statistiques locales ne sont pas affectées.",
@@ -899,6 +901,7 @@
   "DeepSeek Harness sessions cannot be resumed from a terminal. Reopen them in the DeepSeek Harness app.": "Les sessions DeepSeek Harness ne peuvent pas être reprises depuis un terminal. Rouvrez-les dans l’application DeepSeek Harness.",
   "Deleting {0} sessions is not supported yet.": "La suppression des sessions {0} n’est pas encore prise en charge.",
   "Antigravity Session": "Session Antigravity",
+  "Pi Session": "Session Pi",
   "Antigravity sessions cannot be resumed from a terminal. Reopen them in the Antigravity app.": "Les sessions Antigravity ne peuvent pas être reprises depuis un terminal. Rouvrez-les dans l'application Antigravity.",
   "| Antigravity | open the Antigravity app or its VS Code extension |\n": "| Antigravity | ouvrez l’app Antigravity ou son extension VS Code |\n",
   "⚠️ _Antigravity is not running. Using last available data from {date}._\n\n": "⚠️ _Antigravity n’est pas lancé. Dernières données disponibles du {date} utilisées._\n\n",
@@ -909,5 +912,10 @@
   "Cached": "En cache",
   "last fetched {date}": "dernière récupération {date}",
   "Antigravity not running": "Antigravity n’est pas lancé",
-  "Can't read Cursor's encrypted sign-in": "Impossible de lire la connexion chiffrée de Cursor"
+  "Can't read Cursor's encrypted sign-in": "Impossible de lire la connexion chiffrée de Cursor",
+  "Changed files without a diff to show: {count}": "Fichiers modifiés sans diff à afficher : {count}",
+  "Preparing diffs...": "Préparation des diffs...",
+  "No file changes to show.": "Aucune modification de fichier à afficher.",
+  "Turn Changes: {count} files": "Modifications du tour : {count} fichiers",
+  "Failed to show turn changes: {error}": "Impossible d'afficher les modifications du tour : {error}"
 }

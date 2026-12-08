@@ -225,6 +225,8 @@
   "Claude Code Usage: Failed to load usage data": "Claude Code-Nutzung: Nutzungsdaten konnten nicht geladen werden",
   "API Usage Quota - Loading...": "API-Nutzungskontingent - wird geladen...",
   "$(sync~spin) Quota...": "$(sync~spin) Kontingent...",
+  "$(pulse) Plan usage": "$(pulse) Plan-Nutzung",
+  "Plan usage shows here once CCAssist setup is finished.": "Die Plan-Nutzung erscheint hier, sobald die Einrichtung von CCAssist abgeschlossen ist.",
   "Failed to parse Claude API response": "Claude API-Antwort konnte nicht geparst werden",
   "Claude token expired. Run `claude login` to refresh.": "Claude-Token abgelaufen. Führen Sie `claude login` zum Aktualisieren aus.",
   "Third-party access restricted by Anthropic (HTTP 403). Local stats are unaffected.": "Drittanbieterzugriff durch Anthropic eingeschränkt (HTTP 403). Lokale Statistiken sind nicht betroffen.",
@@ -899,6 +901,7 @@
   "DeepSeek Harness sessions cannot be resumed from a terminal. Reopen them in the DeepSeek Harness app.": "DeepSeek-Harness-Sitzungen können nicht im Terminal fortgesetzt werden. Öffnen Sie sie erneut in der DeepSeek-Harness-App.",
   "Deleting {0} sessions is not supported yet.": "Das Löschen von {0}-Sitzungen wird noch nicht unterstützt.",
   "Antigravity Session": "Antigravity-Sitzung",
+  "Pi Session": "Pi-Sitzung",
   "Antigravity sessions cannot be resumed from a terminal. Reopen them in the Antigravity app.": "Antigravity-Sitzungen können nicht im Terminal fortgesetzt werden. Öffnen Sie sie erneut in der Antigravity-App.",
   "| Antigravity | open the Antigravity app or its VS Code extension |\n": "| Antigravity | Antigravity-App oder ihre VS Code-Erweiterung öffnen |\n",
   "⚠️ _Antigravity is not running. Using last available data from {date}._\n\n": "⚠️ _Antigravity läuft nicht. Letzte verfügbare Daten vom {date} werden verwendet._\n\n",
@@ -909,5 +912,10 @@
   "Cached": "Gecacht",
   "last fetched {date}": "zuletzt abgerufen {date}",
   "Antigravity not running": "Antigravity läuft nicht",
-  "Can't read Cursor's encrypted sign-in": "Die verschlüsselte Cursor-Anmeldung kann nicht gelesen werden"
+  "Can't read Cursor's encrypted sign-in": "Die verschlüsselte Cursor-Anmeldung kann nicht gelesen werden",
+  "Changed files without a diff to show: {count}": "Geänderte Dateien ohne anzeigbaren Diff: {count}",
+  "Preparing diffs...": "Diffs werden vorbereitet...",
+  "No file changes to show.": "Keine Dateiänderungen zum Anzeigen.",
+  "Turn Changes: {count} files": "Änderungen des Zugs: {count} Dateien",
+  "Failed to show turn changes: {error}": "Änderungen des Zugs konnten nicht angezeigt werden: {error}"
 }

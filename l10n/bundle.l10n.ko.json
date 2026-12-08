@@ -225,6 +225,8 @@
   "Claude Code Usage: Failed to load usage data": "클로드 코드 사용량: 사용량 데이터를 로드하지 못했습니다.",
   "API Usage Quota - Loading...": "API 사용 할당량 - 로드 중...",
   "$(sync~spin) Quota...": "$(sync~spin) 할당량...",
+  "$(pulse) Plan usage": "$(pulse) 플랜 사용량",
+  "Plan usage shows here once CCAssist setup is finished.": "CCAssist 설정을 마치면 여기에 플랜 사용량이 표시됩니다.",
   "Failed to parse Claude API response": "Claude API 응답을 구문 분석하지 못했습니다.",
   "Claude token expired. Run `claude login` to refresh.": "Claude 토큰이 만료되었습니다. 새로 고치려면 `claude login`을 실행하세요.",
   "Third-party access restricted by Anthropic (HTTP 403). Local stats are unaffected.": "Anthropic(HTTP 403)에 의해 제3자 액세스가 제한됩니다. 지역 통계는 영향을 받지 않습니다.",
@@ -899,6 +901,7 @@
   "DeepSeek Harness sessions cannot be resumed from a terminal. Reopen them in the DeepSeek Harness app.": "DeepSeek Harness 세션은 터미널에서 재개할 수 없습니다. DeepSeek Harness 앱에서 다시 여세요.",
   "Deleting {0} sessions is not supported yet.": "{0} 세션 삭제는 아직 지원되지 않습니다.",
   "Antigravity Session": "Antigravity 세션",
+  "Pi Session": "Pi 세션",
   "Antigravity sessions cannot be resumed from a terminal. Reopen them in the Antigravity app.": "Antigravity 세션은 터미널에서 다시 시작할 수 없습니다. Antigravity 앱에서 다시 여세요.",
   "| Antigravity | open the Antigravity app or its VS Code extension |\n": "| Antigravity | Antigravity 앱 또는 VS Code 확장 프로그램 열기 |\n",
   "⚠️ _Antigravity is not running. Using last available data from {date}._\n\n": "⚠️ _Antigravity가 실행 중이 아닙니다. {date}의 마지막 데이터를 사용합니다._\n\n",
@@ -909,5 +912,10 @@
   "Cached": "캐시됨",
   "last fetched {date}": "마지막으로 가져온 시각 {date}",
   "Antigravity not running": "Antigravity가 실행 중이 아님",
-  "Can't read Cursor's encrypted sign-in": "Cursor의 암호화된 로그인 정보를 읽을 수 없습니다"
+  "Can't read Cursor's encrypted sign-in": "Cursor의 암호화된 로그인 정보를 읽을 수 없습니다",
+  "Changed files without a diff to show: {count}": "표시할 diff가 없는 변경된 파일: {count}",
+  "Preparing diffs...": "diff 준비 중...",
+  "No file changes to show.": "표시할 파일 변경 사항이 없습니다.",
+  "Turn Changes: {count} files": "턴 변경 사항: 파일 {count}개",
+  "Failed to show turn changes: {error}": "턴 변경 사항을 표시하지 못했습니다: {error}"
 }

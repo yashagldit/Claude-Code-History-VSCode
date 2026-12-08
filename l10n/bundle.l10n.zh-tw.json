@@ -225,6 +225,8 @@
   "Claude Code Usage: Failed to load usage data": "Claude Code 用量：無法載入用量資料",
   "API Usage Quota - Loading...": "API 使用配額 - 載入中...",
   "$(sync~spin) Quota...": "$(sync~spin) 配額...",
+  "$(pulse) Plan usage": "$(pulse) 方案用量",
+  "Plan usage shows here once CCAssist setup is finished.": "完成 CCAssist 設定後，方案用量會顯示在這裡。",
   "Failed to parse Claude API response": "無法解析 Claude API 回應",
   "Claude token expired. Run `claude login` to refresh.": "Claude 令牌已過期。執行 `claude login` 重新整理。",
   "Third-party access restricted by Anthropic (HTTP 403). Local stats are unaffected.": "第三方存取受 Anthropic 限制 (HTTP 403)。本地統計資料不受影響。",
@@ -899,6 +901,7 @@
   "DeepSeek Harness sessions cannot be resumed from a terminal. Reopen them in the DeepSeek Harness app.": "DeepSeek Harness 工作階段無法在終端機中繼續，請在 DeepSeek Harness 應用程式中重新開啟。",
   "Deleting {0} sessions is not supported yet.": "目前尚不支援刪除 {0} 工作階段。",
   "Antigravity Session": "Antigravity 工作階段",
+  "Pi Session": "Pi 工作階段",
   "Antigravity sessions cannot be resumed from a terminal. Reopen them in the Antigravity app.": "Antigravity 工作階段無法從終端機繼續。請在 Antigravity 應用程式中重新開啟。",
   "| Antigravity | open the Antigravity app or its VS Code extension |\n": "| Antigravity | 開啟 Antigravity 應用程式或其 VS Code 擴充功能 |\n",
   "⚠️ _Antigravity is not running. Using last available data from {date}._\n\n": "⚠️ _Antigravity 未執行。正在使用 {date} 的最新可用資料。_\n\n",
@@ -909,5 +912,10 @@
   "Cached": "快取",
   "last fetched {date}": "上次取得 {date}",
   "Antigravity not running": "Antigravity 未執行",
-  "Can't read Cursor's encrypted sign-in": "無法讀取 Cursor 的加密登入資訊"
+  "Can't read Cursor's encrypted sign-in": "無法讀取 Cursor 的加密登入資訊",
+  "Changed files without a diff to show: {count}": "沒有可顯示差異的已變更檔案：{count}",
+  "Preparing diffs...": "正在準備差異...",
+  "No file changes to show.": "沒有可顯示的檔案變更。",
+  "Turn Changes: {count} files": "回合變更：{count} 個檔案",
+  "Failed to show turn changes: {error}": "無法顯示回合變更：{error}"
 }
