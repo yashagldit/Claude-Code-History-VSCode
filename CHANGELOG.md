@@ -2,6 +2,45 @@
 
 All notable changes to the Claude Code and Codex Assist extension will be documented in this file.
 
+## [0.9.0] - 2026-12-20
+
+### Added
+
+- **Wrapped** - A new dashboard tab turns your year of AI coding into a short shareable video with its own soundtrack: tokens and sessions, active days and longest streak, peak hour, busiest day, agents, models, and projects. Save it as a video, or save the summary card as an image. Project names are hidden by default, and when your history starts after January 1 the story says which date it covers.
+- **Archive Old Claude Chats** - A new Archive tab moves Claude chats you haven't touched for a while out of `~/.claude` into a folder you choose, such as another drive, to free up space. Archived chats stay in history, search, ccassist MCP, and the File Timeline, and move back automatically when you resume, fork, or rename them. Every move is verified before the original is deleted. Archiving manually or automatically is a Pro feature; restoring is always free.
+- **Antigravity Quota from the `agy` CLI** - When neither the Antigravity app nor its VS Code extension is running, Antigravity plan quota now comes from `agy usage --json` (agy 1.5.28 or later), so a machine with only the `agy` CLI gets a Plan usage card too.
+- **Antigravity Windows in the Status Bar** - The "Customise the status bar" experiment can now show Antigravity's Gemini and Claude/GPT 5-hour and weekly windows separately.
+
+### Improved
+
+- **More Accurate Shell Edits** - File edits Claude makes through Python scripts in Bash are now worked out by running the script's logic instead of pattern-matching it. Far more of these edits now show a real diff, and edits pinned to the wrong file are almost gone.
+- **Clearer Quota Refresh** - A Plan usage card's refresh button now tells you whether the refresh worked, or why it didn't, such as a rate limit or being signed out.
+- **Faster, More Reliable Quota Refresh** - Providers refresh side by side and live data comes first, so one slow or stuck provider no longer holds up the rest.
+- **Quota Polling Pauses When You're Away** - Quota checks stop after 10 minutes without activity in the window, and the dashboard no longer fetches while VS Code is in the background.
+- **Costs for Newly Priced Models** - When a model gets a price after you already used it, its past usage is re-priced automatically instead of staying at $0.
+- **Lower Memory Use** - Diff contents, image caches, and live usage writes are now bounded, so long sessions no longer keep growing memory or rewriting the usage database every 30 seconds.
+- **Updated Model Pricing** - Added rates for GPT-6.3 Astra and corrected the Claude Sonnet 5.5 cache-read rate to $0.10 per million tokens.
+
+## [0.8.6] - 2026-12-09
+
+### Added
+
+- **Pi Support** - Sessions from Pi now appear in history with their own filter and badge, including file changes, usage, and branches you left through `/tree`. You can resume, fork, and delete them. Pi sessions cannot be archived and are not available through ccassist MCP yet.
+- **Review Changes in VS Code's Multi-File Diff** - Review Changes now opens every changed file in one VS Code changes tab, and each turn's summary has a "View all turn changes" button that does the same for that turn. To keep the previous page, set `claude-history.reviewChanges.viewer` to `classic`.
+- **Antigravity Plan Quota on Windows** - Antigravity plan quota now works on Windows as well as macOS and Linux.
+
+### Improved
+
+- **Quota Checks Only for Agents You Use** - Plan usage is now fetched only for the agents you picked in "Agents I use", and the extension no longer reads sign-ins for agents you unticked. New installs pick their agents in a new onboarding step and nothing is fetched until onboarding is finished. Existing setups are unchanged.
+- **Every Installed Agent on Plan Usage** - The Plan usage tab now shows a card for each agent you use that is installed on your computer, even before it has a quota reading, with a hint on how to get one, such as signing in or opening the Antigravity app.
+
+### Fixed
+
+- **Antigravity Compaction Costs** - When Antigravity compacts a long conversation, the tokens used for that summary are now included in the session's cost and usage.
+- **Antigravity File Appends** - Antigravity writes that append to a file now show only what was added, instead of looking like the whole file was rewritten.
+- **Stray Codex Desktop Tool Results** - Context that Codex Desktop records as tool output with no matching call no longer shows up as orphaned tool results.
+- **Models Priced at $0** - Models reported without a date in their name, such as `claude-sonnet-4-5` from Pi or OpenCode, are now priced correctly instead of showing $0.
+
 ## [0.8.5] - 2026-11-26
 
 ### Added

@@ -167,7 +167,7 @@ Open the Command Palette (`Ctrl+Shift+P`) and search for **CCAssist** — refres
 |----------|--------|
 | `Ctrl+Alt+;` | Recent file changes (quick pick) |
 
-Additional actions (show diff, apply changes, open file, view file changes, show in timeline) are available via right-click context menus.
+Show in timeline is available via the right-click context menu in the explorer and editor.
 
 ## ⚙️ Configuration
 
